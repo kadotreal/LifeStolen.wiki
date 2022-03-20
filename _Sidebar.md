@@ -1,6 +1,5 @@
 **LifeStolen Wiki**
 
-
 ***
 
 **Getting Started**
