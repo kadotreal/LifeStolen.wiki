@@ -1,1 +1,1 @@
-s
+LifeStolen was a plugin I created in January 2022, this is the official wiki for it.
