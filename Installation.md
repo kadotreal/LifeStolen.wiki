@@ -6,3 +6,7 @@ Spigot, Bukkit or Paper
 2. Move the LifeStolen jar file to your minecraft server's plugin folder
 3. Restart the server (You can do a reload confirm but it could make the server or plugin unstable)
 4. Start using LifeStolen for your server.
+
+BungeeCord
+
+Currently, there is no official BungeeCord release, I am planning of working on one but as of right now there is no BungeeCord release
