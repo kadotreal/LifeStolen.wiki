@@ -10,4 +10,7 @@ Commands can change lots of things or do lots of things, this plugins also do th
 With commands, crafting recipes are also good for certain things. This plugin also has those:
 
 ![](https://i.imgur.com/GRjXI8E.png)
-> Heart
+> Heart from (Snapshot 1.0-2.0)
+
+![](https://user-images.githubusercontent.com/76606192/159157081-bb52c360-4ade-468b-aa9c-86ea788dcf4f.png)
+> Heart as of Snapshot 2.0
