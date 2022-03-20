@@ -1,1 +1,11 @@
-LifeStolen was a plugin I created in January 2022, this is the official wiki for it.
+**LifeStolen Wiki**
+
+
+***
+
+**Getting Started**
+
+* [Installation](https://github.com/kadotcom/lifestolen/wiki/Installation)
+* [Commands and Crafting Recipes](https://github.com/kadotcom/lifestolen/wiki/Commands-and-Crafting-Recipes)
+
+More will be added while the plugin continues to get updated
