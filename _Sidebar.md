@@ -1,5 +1,7 @@
 **LifeStolen Wiki**
 
+* [Home Page](https://github.com/kadotcom/lifestolen/wiki)
+
 ***
 
 **Getting Started**
