@@ -15,7 +15,7 @@ Commands can change lots of things or do lots of things, this plugins also do th
 
 With commands, crafting recipes are also good for certain things. This plugin also has those:
 
-> Note: As of Snapshot 2.0, the crafting recipe for a Heart can now be changed with the config.yml so the crafting recipe can or will be different servers
+> Note: As of Snapshot 2.0, the crafting recipe for a Heart can now be changed with the config.yml so the crafting recipe can or will be different on servers
 
 
 ![](https://i.imgur.com/GRjXI8E.png)
