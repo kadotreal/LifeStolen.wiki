@@ -13,5 +13,6 @@
 **Misc**
 
 * [Roadmap](https://github.com/kadotcom/lifestolen/wiki/Roadmap)
+* [Special Thanks](https://github.com/kadotcom/lifestolen/wiki/Special-Thanks)
 
 More will be added while the plugin continues to get updated
