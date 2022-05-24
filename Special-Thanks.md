@@ -1,4 +1,4 @@
-This is a little thing to thank what/whoever helped me make this plugin.
+This is a little thing to thank what helped me make this plugin.
 
 
 Websites
