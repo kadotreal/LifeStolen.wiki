@@ -1,0 +1,14 @@
+This is a little thing to thank what/whoever helped me make this plugin.
+
+
+Websites
+
+* https://www.spigotmc.org/forums/
+* https://stackoverflow.com/
+
+
+YouTube Tutorials (and the people who made the videos/playlists)
+
+* Kody Simpson ([Spigot Plugin Development](https://www.youtube.com/playlist?list=PLfu_Bpi_zcDNEKmR82hnbv9UxQ16nUBF7))
+* TechnoVision ([Spigot Plugin Tutorials](https://www.youtube.com/playlist?list=PLDhiRTZ_vnoUvdrkTnaWP_hPmbj2JfPAF))
+
