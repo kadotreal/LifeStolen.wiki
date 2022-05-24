@@ -11,6 +11,7 @@
 
 **Misc**
 
+* [Configuration](https://github.com/kadotcom/lifestolen/wiki/Configuration)
 * [Roadmap](https://github.com/kadotcom/lifestolen/wiki/Roadmap)
 
 More will be added while the plugin continues to get updated
