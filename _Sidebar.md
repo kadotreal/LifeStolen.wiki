@@ -10,6 +10,8 @@
 * [Commands and Crafting Recipes](https://github.com/kadotcom/lifestolen/wiki/Commands-and-Crafting-Recipes)
 * [Configuration](https://github.com/kadotcom/lifestolen/wiki/Configuration)
 
+***
+
 **Misc**
 
 * [Roadmap](https://github.com/kadotcom/lifestolen/wiki/Roadmap)
