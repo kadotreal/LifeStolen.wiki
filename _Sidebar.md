@@ -1,6 +1,7 @@
 **LifeStolen Wiki**
 
 * [Home Page](https://github.com/kadotcom/lifestolen/wiki)
+* [Discord](https://discord.gg/2wNv7MSJaw)
 
 ***
 
