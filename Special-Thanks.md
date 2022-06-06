@@ -15,4 +15,4 @@ YouTube Tutorials (and the people who made the videos/playlists)
 People who gave suggestions
 
 * Oildnz421 (Gave suggestions for adding ban times among other stuff relating to the ban system and gave two other suggestions for commands)
-* anastasios.exe (Gave the idea for a max health cap) 
+* anastasios.exe (Gave the suggestion for the max health cap) 
