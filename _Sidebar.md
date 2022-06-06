@@ -15,6 +15,7 @@
 
 **Misc**
 
+* [FAQ](https://github.com/kadotcom/lifestolen/wiki/FAQ)
 * [Roadmap](https://github.com/kadotcom/lifestolen/wiki/Roadmap)
 * [Special Thanks](https://github.com/kadotcom/lifestolen/wiki/Special-Thanks)
 
