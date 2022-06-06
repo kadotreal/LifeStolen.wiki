@@ -1,5 +1,11 @@
 ## General Configs
-returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)
+returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)\
+MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)
+
+## Banning Configs
+banTime - Ban duration in seconds. (Default: **86400**)\
+banReason - The ban message. (Default: **You ran out of hearts.**)\
+kickMessage - Kick message for when you get banned. (Default: **You ran out of hearts...**)
 
 ## Crafting Configs
 HeartRecipe - List of items that can be used to make a heart item in-game
