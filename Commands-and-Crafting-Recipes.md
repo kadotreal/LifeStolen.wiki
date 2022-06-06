@@ -10,9 +10,9 @@ Commands can change lots of things or do lots of things, this plugins also do th
 
 /giveheart - Gives you a heart item. (Permission: lifestolen.giveheart)
 
-/sethealth  - Sets the players health (Permission: lifestolen.sethealth) [SNAPSHOT 2.2]
+/sethealth  - Sets the players health (Permission: lifestolen.sethealth)
 
-/withdraw - Withdraws a heart. (Permission: None) [SNAPSHOT 2.2]
+/withdraw - Withdraws a heart. (Permission: None)
 
 
 ***
