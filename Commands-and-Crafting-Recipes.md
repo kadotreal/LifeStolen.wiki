@@ -3,18 +3,19 @@
 Commands can change lots of things or do lots of things, this plugins also do the same thing so here are those commands:
 
 ***
+> As of Snapshot 3.0, the permissions can be changed through the config, so please note that.
 
-/resethp - Resets everyones hearts back to what you have it set to in the config (Permission: lifestolen.resethealth) (Before Snapshot 2.0, the command was /resethealth)
+/resethp - Resets everyones hearts back to what you have it set to in the config (Default Permission: lifestolen.resethealth) (Before Snapshot 2.0, the command was /resethealth)
 
-/health - Shows how much health you have. (Permission: None)
+/health - Shows how much health you have. (Default Permission: None)
 
-/giveheart - Gives you a heart item. (Permission: lifestolen.giveheart)
+/giveheart - Gives you a heart item. (Default Permission: lifestolen.giveheart)
 
-/sethealth  - Sets the players health. (Permission: lifestolen.sethealth)
+/sethealth  - Sets the players health. (Default Permission: lifestolen.sethealth)
 
-/addhealth  - Adds to the players health. (Permission: lifestolen.addhealth)
+/addhealth  - Adds to the players health. (Default Permission: lifestolen.sethealth)
 
-/removehealth  - Removes from the players health. (Permission: lifestolen.removehealth)
+/removehealth  - Removes from the players health. (Default Permission: lifestolen.removehealth)
 
 /withdraw - Withdraws a heart. (Permission: None)
 
