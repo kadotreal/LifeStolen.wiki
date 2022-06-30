@@ -12,6 +12,10 @@ Commands can change lots of things or do lots of things, this plugins also do th
 
 /sethealth  - Sets the players health. (Permission: lifestolen.sethealth)
 
+/addhealth  - Adds to the players health. (Permission: lifestolen.addhealth)
+
+/removehealth  - Removes from the players health. (Permission: lifestolen.removehealth)
+
 /withdraw - Withdraws a heart. (Permission: None)
 
 
