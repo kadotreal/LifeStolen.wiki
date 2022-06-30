@@ -28,8 +28,8 @@ heartItem - Item used for hearts (Default: **REDSTONE**)
 
 ## Banning Configs
 banTime - Ban duration in seconds. (Default: **86400**)\
-banReason - The ban message. (Default: **You ran out of hearts.**)\
-kickMessage - Kick message for when you get banned. (Default: **You ran out of hearts...**)
+banReason - The ban message. (Default: **&4You ran out of hearts.**)\
+kickMessage - Kick message for when you get banned. (Default: **&4You ran out of hearts...**)
 
 ## Crafting Configs
 HeartRecipe - List of items that can be used to make a heart item in-game
