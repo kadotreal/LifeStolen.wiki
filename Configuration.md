@@ -2,6 +2,26 @@
 returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)\
 MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)
 
+# Permission Configs
+
+permissions - List of command permissions that you can change
+* sethealth:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.sethealth**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command.**)
+*  addhealth:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.sethealth**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command.**)
+*  removehealth:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.removehealth**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command.**)
+*  resethp:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.resethealth**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command.**)
+*  giveheart:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.giveheart**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command. You will have to craft a heart.**)
+*  permissionToDoEverything - The permission someone needs to run all permission based commands. (Default: **lifestolen.***)
+
 # Item Configs
 
 heartItem - Item used for hearts (Default: **REDSTONE**)
