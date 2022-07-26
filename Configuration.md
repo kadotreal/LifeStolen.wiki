@@ -1,6 +1,7 @@
 ## General Configs
 returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)\
-MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)
+MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)\
+banOnDeath - If set true the player will be banned when they lose all their hearts, if set to false the player will be put in spectator instead. (Default: **true**)
 
 # Permission Configs
 
@@ -20,11 +21,17 @@ permissions - List of command permissions that you can change
 *  giveheart:
 1.    permission - The permission someone needs to run this command. (Default: **lifestolen.giveheart**)
 2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command. You will have to craft a heart.**)
+*  reload:
+1.    permission - The permission someone needs to run this command. (Default: **lifestolen.reload**)
+2.    permission-message - The message that shows when someone tries to run a command with the incorrect permissions. (Default: **&f[&cLifeStolen&f] You don't have permission to use this command.**)
 *  permissionToDoEverything - The permission someone needs to run all permission based commands. (Default: **lifestolen.***)
 
 # Item Configs
 
-heartItem - Item used for hearts (Default: **REDSTONE**)
+heart - Heart item
+* isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
+* disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
+* item - Item used for hearts (Default: **REDSTONE**)
 
 ## Banning Configs
 banTime - Ban duration in seconds. (Default: **86400**)\
