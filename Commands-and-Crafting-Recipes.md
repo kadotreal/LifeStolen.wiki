@@ -19,6 +19,8 @@ Commands can change lots of things or do lots of things, this plugins also do th
 
 /withdraw - Withdraws a heart. (Permission: None)
 
+/reloadls - Reloads the config (Default Permission: lifestolen.reload)
+
 
 ***
 
