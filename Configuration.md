@@ -1,7 +1,8 @@
 ## General Configs
 returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)\
 MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)\
-banOnDeath - If set true the player will be banned when they lose all their hearts, if set to false the player will be put in spectator instead. (Default: **true**)
+banOnDeath - If set true the player will be banned when they lose all their hearts, if set to false the player will be put in spectator instead. (Default: **true**)\
+anyDeathRemovesHearts - If set false the player will only lose hearts if another player kills them. (Default: **true**)
 
 # Permission Configs
 
@@ -29,9 +30,18 @@ permissions - List of command permissions that you can change
 # Item Configs
 
 heart - Heart item
+* itemName - Item name. (Default: *Heart*)
+* itemLore - Item lore. (Default: *This will give you one heart.*)
 * isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
 * disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
 * item - Item used for hearts (Default: **REDSTONE**)
+
+reviver - Reviver item
+* itemName - Item name. (Default: *Reviver*)
+* itemLore - Item lore. (Default: *This will revive someone.*)
+* isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
+* disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
+* item - Item used for hearts (Default: **BEACON**)
 
 ## Banning Configs
 banTime - Ban duration in seconds. (Default: **86400**)\
@@ -49,3 +59,14 @@ HeartRecipe - List of items that can be used to make a heart item in-game
 *    Slot7 - Seventh slot in a crafting table to craft a heart item (Default: **AIR**)
 *    Slot8 - Eighth slot in a crafting table to craft a heart item (Default: **REDSTONE_BLOCK**)
 *    Slot9 - Ninth slot in a crafting table to craft a heart item (Default: **AIR**)
+
+ReviverRecipe - List of items that can be used to make a reviver item in-game
+*    Slot1 - First slot in a crafting table to craft a reviver item (Default: **DIAMOND_BLOCK**)
+*    Slot2 - Second slot in a crafting table to craft a reviver item (Default: **DIAMOND_BLOCK**)
+*    Slot3 - Third slot in a crafting table to craft a reviver item (Default: **DIAMOND_BLOCK**)
+*    Slot4 - Fourth slot in a crafting table to craft a reviver item (Default: **EMERALD_BLOCK**)
+*    Slot5 - Fifth slot in a crafting table to craft a reviver item (Default: **NETHER_STAR**)
+*    Slot6 - Sixth slot in a crafting table to craft a reviver item (Default: **EMERALD_BLOCK**)
+*    Slot7 - Seventh slot in a crafting table to craft a reviver item (Default: **OBSIDIAN**)
+*    Slot8 - Eighth slot in a crafting table to craft a reviver item (Default: **OBSIDIAN**)
+*    Slot9 - Ninth slot in a crafting table to craft a reviver item (Default: **OBSIDIAN**)
