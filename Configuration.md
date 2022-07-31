@@ -30,15 +30,15 @@ permissions - List of command permissions that you can change
 # Item Configs
 
 heart - Heart item
-* itemName - Item name. (Default: *Heart*)
-* itemLore - Item lore. (Default: *This will give you one heart.*)
+* itemName - Item name. (Default: **Heart**)
+* itemLore - Item lore. (Default: **This will give you one heart.**)
 * isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
 * disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
 * item - Item used for hearts (Default: **REDSTONE**)
 
 reviver - Reviver item
-* itemName - Item name. (Default: *Reviver*)
-* itemLore - Item lore. (Default: *This will revive someone.*)
+* itemName - Item name. (Default: **Reviver**)
+* itemLore - Item lore. (Default: **This will revive someone.**)
 * isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
 * disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
 * item - Item used for hearts (Default: **BEACON**)
