@@ -30,7 +30,13 @@ With commands, crafting recipes are also good for certain things. This plugin al
 
 
 ![](https://i.imgur.com/GRjXI8E.png)
-> Heart from (Snapshot 1.0-2.0)
+> Heart from Snapshot 1.0-2.0
 
 ![](https://user-images.githubusercontent.com/76606192/159157081-bb52c360-4ade-468b-aa9c-86ea788dcf4f.png)
 > Default heart recipe as of Snapshot 2.0
+
+![](https://user-images.githubusercontent.com/76606192/182036373-b3dedafa-7ea6-42ed-a4ea-5ad253c35388.png)
+> Reviver test recipe from Pre-Release 1.0
+
+![](https://user-images.githubusercontent.com/76606192/182036411-fe37b190-facb-4b31-9aff-427fc3defc88.png)
+> Default reviver recipe as of Pre-Release 2.0
