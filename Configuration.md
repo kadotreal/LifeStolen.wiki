@@ -1,5 +1,9 @@
 ## General Configs
-returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)\
+
+HP - Health settings:
+* startHP - When a player first joins a server, the health will be set to this. (Default: **20**)
+* returnHP - When a player is unbanned, their health will reset to the set value (Default: **20**)
+
 MaxHP - HP that when reached, the player will not gain anymore health (Default: **120**)\
 banOnDeath - If set true the player will be banned when they lose all their hearts, if set to false the player will be put in spectator instead. (Default: **true**)\
 anyDeathRemovesHearts - If set false the player will only lose hearts if another player kills them. (Default: **true**)
@@ -40,7 +44,7 @@ reviver - Reviver item
 * itemName - Item name. (Default: **Reviver**)
 * itemLore - Item lore. (Default: **This will revive someone.**)
 * isEnabled - Indicates if an item is enabled or disabled. (Default: **true**)
-* disabledMessage - Message that appears if this item is disabled (Default: **&cThe heart item is disabled on this server.**)
+* disabledMessage - Message that appears if this item is disabled (Default: **&cThe reviver item is disabled on this server.**)
 * item - Item used for hearts (Default: **BEACON**)
 
 ## Banning Configs
