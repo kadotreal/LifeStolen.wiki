@@ -21,7 +21,7 @@ Commands can change lots of things or do lots of things, this plugins also do th
 
 /reloadls - Reloads the config (Default Permission: lifestolen.reload)
 
-/lshelp - Reloads the config (Permission: None)
+/lshelp - Shows every command with the plugin (Permission: None)
 
 ***
 
