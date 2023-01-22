@@ -14,6 +14,8 @@ publicDeathAnnouncement - The message that appears when player loses all their h
 
 clearItemsOnFullDeath - When a player dies and get banned, all the players items will be cleared. Only if banOnDeath is true. (Default: **false**)
 
+dropHeartOnDeath- Heart Item drops when a player dies from a player if anyDeathRemovesHearts is false, or by anything if anyDeathRemovesHearts is true
+ (Default: **false**)
 
 # Permission Configs
 
