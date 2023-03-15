@@ -3,7 +3,7 @@
 Commands can change lots of things or do lots of things, this plugins also do the same thing so here are those commands:
 
 ***
-> As of Snapshot 3.0, the permissions can be changed through the config.yml, so permissions on other server might be different.
+> As of Snapshot 3.0, the permissions can be changed through the config.yml, so permissions on other server might be different. If the server you are playing on has LifeStolen and the heart recipe is different, please look for it, or ask the server owner for the recipe.
 
 /resethp - Resets everyones hearts back to what you have it set to in the config (Default Permission: lifestolen.resethealth) (Before Snapshot 2.0, the command was /resethealth)
 
