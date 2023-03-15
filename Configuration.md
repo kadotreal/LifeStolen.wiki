@@ -70,6 +70,7 @@ reviver - Reviver item
 
 ## Banning Configs
 banTime - Ban duration in seconds. (Default: **86400**)\
+permBan - Will override the ban time and permanently ban the player. (Default: **false**)\
 banReason - The ban message. (Default: **&4You ran out of hearts.**)\
 kickMessage - Kick message for when you get banned. (Default: **&4You ran out of hearts...**)
 
